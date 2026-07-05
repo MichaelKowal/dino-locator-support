@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dino Locator — Support</title>
+  <style>
+    :root {
+      --accent: #8b5e3c;
+      --text: #2d2a26;
+      --muted: #6b655e;
+      --bg: #faf7f2;
+      --card: #ffffff;
+      --border: #e6dfd4;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.6;
+    }
+    header {
+      background: var(--accent);
+      color: #fff;
+      padding: 3rem 1.5rem 2.5rem;
+      text-align: center;
+    }
+    header h1 { margin: 0 0 0.25rem; font-size: 2rem; }
+    header p { margin: 0; opacity: 0.9; }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem 4rem;
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+    h2 { margin-top: 0; font-size: 1.25rem; }
+    a { color: var(--accent); }
+    details {
+      border-bottom: 1px solid var(--border);
+      padding: 0.6rem 0;
+    }
+    details:last-of-type { border-bottom: none; }
+    summary { cursor: pointer; font-weight: 600; }
+    details p { color: var(--muted); margin: 0.5rem 0 0.25rem; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      padding: 0 1.5rem 2rem;
+    }
+    footer a { color: var(--muted); }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🦕 Dino Locator</h1>
+    <p>Support &amp; Help</p>
+  </header>
+  <main>
+    <section>
+      <h2>Contact Us</h2>
+      <p>Have a question, found a bug, or want to suggest a feature? We'd love to hear from you.</p>
+      <p>Email: <a href="mailto:dino-locator@outlook.com">dino-locator@outlook.com</a></p>
+      <p>We aim to respond within a few business days.</p>
+    </section>
+
+    <section>
+      <h2>Frequently Asked Questions</h2>
+
+      <details>
+        <summary>Where does the fossil data come from?</summary>
+        <p>Dino Locator uses the <a href="https://www.gbif.org" target="_blank" rel="noopener">Global Biodiversity Information Facility (GBIF)</a>, an open database of biodiversity records contributed by museums and research institutions around the world. Species descriptions and images come from Wikipedia.</p>
+      </details>
+
+      <details>
+        <summary>Why does the app ask for my location?</summary>
+        <p>Your location is used only to search for fossil specimens discovered near you. It is used while the app is open, is never stored by us, and is never shared with anyone other than the GBIF search service that returns nearby results. You can also browse the map without granting location access.</p>
+      </details>
+
+      <details>
+        <summary>Why don't I see any fossils near me?</summary>
+        <p>GBIF records depend on what museums and researchers have digitized. Some regions have sparse coverage. Try zooming out on the map or increasing the search radius in Settings.</p>
+      </details>
+
+      <details>
+        <summary>How does the Fossil of the Day widget work?</summary>
+        <p>Add the Dino Locator widget from your Home Screen (long-press the Home Screen, tap +, and search for Dino Locator). It features a new fossil each day. You can also enable a daily notification in the app's Settings tab.</p>
+      </details>
+
+      <details>
+        <summary>Can I turn off notifications?</summary>
+        <p>Yes — notifications are optional and off by default. You can toggle them in the app's Settings tab, or in iOS Settings &gt; Notifications &gt; Dino Locator.</p>
+      </details>
+
+      <details>
+        <summary>What is the tip jar?</summary>
+        <p>Dino Locator is free to use. If you enjoy the app, you can leave an optional tip to support development. Tips are one-time purchases processed securely by Apple and unlock no additional features.</p>
+      </details>
+
+      <details>
+        <summary>Can visiting a fossil site mean I can dig there?</summary>
+        <p>No. Fossil records shown in the app are historical occurrence data. Many sites are on private land or protected areas, and fossil collection is regulated in most places. Always check local laws and obtain permission before any fossil hunting.</p>
+      </details>
+    </section>
+
+    <section>
+      <h2>Privacy</h2>
+      <p>Dino Locator collects no personal data and includes no analytics or tracking. Read the full <a href="privacy.html">Privacy Policy</a>.</p>
+    </section>
+  </main>
+  <footer>
+    <p>© 2026 Riddell Kowal · <a href="privacy.html">Privacy Policy</a></p>
+  </footer>
+</body>
+</html>
